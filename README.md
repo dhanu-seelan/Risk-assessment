@@ -26,7 +26,7 @@ To audit and monitor cloud activity in AWS using AWS CloudTrail by viewing and a
 **Screenshot 1: AWS CloudTrail Dashboard**
 
 <!-- Add Screenshot 1 here -->
-<img width="1913" height="1078" alt="Screenshot 2026-12-02 085234" src="https://github.com/user-attachments/assets/f7252178-370b-46fa-a58c-9a6ebfcc1dc3" />
+<img width="1241" height="637" alt="Screenshot 2026-12-08 083819" src="https://github.com/user-attachments/assets/19c5cfc0-dc1d-4b00-aa10-5386a980441c" />
 
 
 ### Step 2: Open Event History
