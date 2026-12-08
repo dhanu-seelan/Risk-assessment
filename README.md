@@ -48,7 +48,7 @@ The Event History page may display the following information:
 
 <!-- Add Screenshot 2 here -->
 
-<img width="1917" height="1087" alt="Screenshot 2026-12-02 085305" src="https://github.com/user-attachments/assets/14929506-258b-4391-ad89-ca947354a648" />
+<img width="1257" height="637" alt="Screenshot 2026-12-08 083937" src="https://github.com/user-attachments/assets/cd106e12-76ec-4a64-861c-da4f5c916189" />
 
 
 ---
